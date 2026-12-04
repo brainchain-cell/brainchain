@@ -1,5 +1,47 @@
 [
   {
+    "id": "75e5dd0c4a7c72c1",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "Google AI",
+    "date": "2026-12-03T18:00:00+00:00"
+  },
+  {
+    "id": "d6b6a32a1b442e60",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "Google AI",
+    "date": "2026-12-03T17:00:00+00:00"
+  },
+  {
+    "id": "4cb875fa8c036c79",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI",
+    "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "id": "3a538bff38163b68",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI",
+    "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "id": "945434b71ed25cba",
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI",
+    "date": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "id": "3e66faa090f5761e",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "OpenAI",
+    "date": "2026-12-03T08:00:00+00:00"
+  },
+  {
     "id": "b29cd02dde08de01",
     "title": "The demand for frontier intelligence",
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -14,32 +56,11 @@
     "date": "2026-12-02T20:00:00+00:00"
   },
   {
-    "id": "1e64b36b869d8d72",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "id": "5bd1befd09e03063",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "source": "OpenAI",
-    "date": "2026-12-02T01:05:00+00:00"
-  },
-  {
-    "id": "29451cfad35c65c6",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "url": "https://openai.com/business/customer-stories/godaddy",
-    "source": "OpenAI",
-    "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-    "id": "b0b0d8a03e09294c",
-    "title": "Momentic builds software tests that adapt as products change",
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "source": "OpenAI",
-    "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-    "id": "02aec8b53abe4b23",
-    "title": "Bringing dots to more people in ChatGPT",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "source": "OpenAI",
-    "date": "2026-12-02T00:00:00+00:00"
+    "date": "2026-12-02T08:00:00+00:00"
   },
   {
     "id": "4fa80021a48c6614",
@@ -61,26 +82,5 @@
     "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
     "source": "Google AI",
     "date": "2026-11-24T16:00:00+00:00"
-  },
-  {
-    "id": "d6fdac3c20f42b84",
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "source": "Google AI",
-    "date": "2026-11-23T17:00:00+00:00"
-  },
-  {
-    "id": "1b3aafed7dd5d45c",
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "source": "Google AI",
-    "date": "2026-11-19T18:00:00+00:00"
-  },
-  {
-    "id": "d47c74f9a7ce43a8",
-    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-    "source": "Google AI",
-    "date": "2026-11-19T17:00:00+00:00"
   }
 ]
