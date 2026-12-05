@@ -1,5 +1,19 @@
 [
   {
+    "id": "7dd96501f27b5a89",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI",
+    "date": "2026-12-04T16:00:00+00:00"
+  },
+  {
+    "id": "d5586bff1aad9fb6",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI",
+    "date": "2026-12-04T00:00:00+00:00"
+  },
+  {
     "id": "75e5dd0c4a7c72c1",
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -47,20 +61,6 @@
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
     "source": "OpenAI",
     "date": "2026-12-02T20:00:00+00:00"
-  },
-  {
-    "id": "cb268dfcb2ffdabc",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "source": "OpenAI",
-    "date": "2026-12-02T20:00:00+00:00"
-  },
-  {
-    "id": "5bd1befd09e03063",
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "source": "OpenAI",
-    "date": "2026-12-02T08:00:00+00:00"
   },
   {
     "id": "4fa80021a48c6614",
