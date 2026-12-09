@@ -1,5 +1,40 @@
 [
   {
+    "id": "8e6b1c07d0ac437b",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI",
+    "date": "2026-12-09T16:00:00+00:00"
+  },
+  {
+    "id": "ed1489c8631c87b3",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI",
+    "date": "2026-12-08T18:00:00+00:00"
+  },
+  {
+    "id": "8930167b62139fb9",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "source": "Google AI",
+    "date": "2026-12-08T17:00:00+00:00"
+  },
+  {
+    "id": "c876d96cc3a8eb73",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "source": "Google AI",
+    "date": "2026-12-08T17:00:00+00:00"
+  },
+  {
+    "id": "6e720a665ec56d08",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI",
+    "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
     "id": "9d9823e93f22dcd6",
     "title": "Millennium expands access to OpenAI models and expertise",
     "url": "https://openai.com/index/millennium-expands-openai-access",
@@ -28,13 +63,6 @@
     "date": "2026-12-04T16:00:00+00:00"
   },
   {
-    "id": "d5586bff1aad9fb6",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "source": "OpenAI",
-    "date": "2026-12-04T00:00:00+00:00"
-  },
-  {
     "id": "75e5dd0c4a7c72c1",
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -49,38 +77,10 @@
     "date": "2026-12-03T17:00:00+00:00"
   },
   {
-    "id": "4cb875fa8c036c79",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "url": "https://openai.com/business/customer-stories/intuit",
-    "source": "OpenAI",
-    "date": "2026-12-03T14:00:00+00:00"
-  },
-  {
     "id": "3a538bff38163b68",
     "title": "3 Gemini holiday trends — and prompts to try",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
     "source": "Google AI",
     "date": "2026-12-03T14:00:00+00:00"
-  },
-  {
-    "id": "945434b71ed25cba",
-    "title": "How we measure alignment",
-    "url": "https://openai.com/index/how-we-measure-alignment",
-    "source": "OpenAI",
-    "date": "2026-12-03T12:00:00+00:00"
-  },
-  {
-    "id": "4fa80021a48c6614",
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "source": "Google AI",
-    "date": "2026-11-30T17:00:00+00:00"
-  },
-  {
-    "id": "a5b261eb143af56b",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "source": "Google AI",
-    "date": "2026-11-30T15:00:00+00:00"
   }
 ]
