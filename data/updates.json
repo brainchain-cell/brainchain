@@ -1,5 +1,12 @@
 [
   {
+    "id": "e81222d1930030d5",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI",
+    "date": "2026-12-11T00:00:00+00:00"
+  },
+  {
     "id": "7ece8811cec0e5df",
     "title": "New updates to SynthID Detector",
     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -42,6 +49,20 @@
     "date": "2026-12-10T14:00:00+00:00"
   },
   {
+    "id": "262bf506e3e1dae9",
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI",
+    "date": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "4009cd96dd729370",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI",
+    "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
     "id": "24af17d4f6e9c01a",
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -61,26 +82,5 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "source": "Google AI",
     "date": "2026-12-09T17:00:00+00:00"
-  },
-  {
-    "id": "8e6b1c07d0ac437b",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "source": "OpenAI",
-    "date": "2026-12-09T16:00:00+00:00"
-  },
-  {
-    "id": "d07834eb3d561c92",
-    "title": "How much water and electricity does AI use?",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "source": "OpenAI",
-    "date": "2026-12-09T09:00:00+00:00"
-  },
-  {
-    "id": "ed1489c8631c87b3",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "source": "OpenAI",
-    "date": "2026-12-08T18:00:00+00:00"
   }
 ]
