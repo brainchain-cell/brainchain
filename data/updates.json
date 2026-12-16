@@ -1,15 +1,22 @@
 [
   {
-    "id": "4e15380ee7ce05b5",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "id": "b9e09e746230010f",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "source": "OpenAI",
-    "date": "2026-12-15T18:00:00+00:00"
+    "date": "2026-12-16T00:00:00+00:00"
   },
   {
     "id": "e86aae62215a24bc",
     "title": "Dynamic Weird Machine Programming",
     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI",
+    "date": "2026-12-15T18:00:00+00:00"
+  },
+  {
+    "id": "4e15380ee7ce05b5",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "date": "2026-12-15T18:00:00+00:00"
   },
@@ -61,13 +68,6 @@
     "url": "https://openai.com/index/norad-tracks-santa-2026",
     "source": "OpenAI",
     "date": "2026-12-14T20:00:00+00:00"
-  },
-  {
-    "id": "db0dc8bb8f489155",
-    "title": "Meet Skydive",
-    "url": "https://openai.com/index/meet-skydive",
-    "source": "OpenAI",
-    "date": "2026-12-14T18:00:00+00:00"
   },
   {
     "id": "7ece8811cec0e5df",
