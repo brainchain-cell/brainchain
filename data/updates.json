@@ -1,5 +1,19 @@
 [
   {
+    "id": "a9e79e8ade0e8634",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "date": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "id": "ebba7d7b1d91adf3",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "Google AI",
+    "date": "2026-12-16T16:00:00+00:00"
+  },
+  {
     "id": "b9e09e746230010f",
     "title": "How Deutsche Telekom turns conversation into connection",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -7,16 +21,23 @@
     "date": "2026-12-16T00:00:00+00:00"
   },
   {
-    "id": "e86aae62215a24bc",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "id": "620dd4cd8a62a45f",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "source": "OpenAI",
-    "date": "2026-12-15T18:00:00+00:00"
+    "date": "2026-12-16T00:00:00+00:00"
   },
   {
     "id": "4e15380ee7ce05b5",
     "title": "The judgement bubble",
     "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI",
+    "date": "2026-12-15T18:00:00+00:00"
+  },
+  {
+    "id": "e86aae62215a24bc",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "date": "2026-12-15T18:00:00+00:00"
   },
@@ -56,30 +77,9 @@
     "date": "2026-12-15T08:00:00+00:00"
   },
   {
-    "id": "297804c941d40c1c",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "source": "OpenAI",
-    "date": "2026-12-15T06:00:00+00:00"
-  },
-  {
-    "id": "974ad9b2839a5e5f",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "source": "OpenAI",
-    "date": "2026-12-14T20:00:00+00:00"
-  },
-  {
     "id": "7ece8811cec0e5df",
     "title": "New updates to SynthID Detector",
     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "source": "Google AI",
-    "date": "2026-12-10T17:00:00+00:00"
-  },
-  {
-    "id": "b2c90614b5e44038",
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
     "source": "Google AI",
     "date": "2026-12-10T17:00:00+00:00"
   }
