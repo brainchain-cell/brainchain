@@ -1,5 +1,33 @@
 [
   {
+    "id": "87588e29dd0215bb",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "date": "2026-12-17T17:00:00+00:00"
+  },
+  {
+    "id": "c55ac896ce09b958",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI",
+    "date": "2026-12-17T17:00:00+00:00"
+  },
+  {
+    "id": "e5453592470cc1df",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI",
+    "date": "2026-12-17T17:00:00+00:00"
+  },
+  {
+    "id": "5780ebee5f59eacf",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI",
+    "date": "2026-12-17T14:00:00+00:00"
+  },
+  {
     "id": "a9e79e8ade0e8634",
     "title": "PerfectTed is making AI everyone’s advantage",
     "url": "https://openai.com/business/customer-stories/perfectted",
@@ -54,33 +82,5 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "source": "Google AI",
     "date": "2026-12-15T17:30:00+00:00"
-  },
-  {
-    "id": "3681d10be0013ba1",
-    "title": "How scientists really use AI, according to new data",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "source": "Google AI",
-    "date": "2026-12-15T15:00:00+00:00"
-  },
-  {
-    "id": "c5aed2515ead2fc7",
-    "title": "3 things we learned from 60 million AI interactions",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-    "source": "Google AI",
-    "date": "2026-12-15T14:00:00+00:00"
-  },
-  {
-    "id": "4e8d7ac29fe69b03",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "source": "OpenAI",
-    "date": "2026-12-15T08:00:00+00:00"
-  },
-  {
-    "id": "7ece8811cec0e5df",
-    "title": "New updates to SynthID Detector",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "source": "Google AI",
-    "date": "2026-12-10T17:00:00+00:00"
   }
 ]
