@@ -1,10 +1,52 @@
 [
   {
-    "id": "87588e29dd0215bb",
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
+    "id": "5deaeedc4f145dbf",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI",
+    "date": "2026-12-18T16:00:00+00:00"
+  },
+  {
+    "id": "88f5bfc0a828ea1a",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
     "source": "OpenAI",
-    "date": "2026-12-17T17:00:00+00:00"
+    "date": "2026-12-18T11:30:00+00:00"
+  },
+  {
+    "id": "88243b2551bd3a7b",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI",
+    "date": "2026-12-18T08:00:00+00:00"
+  },
+  {
+    "id": "59a3bc9939b05d6b",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI",
+    "date": "2026-12-18T08:00:00+00:00"
+  },
+  {
+    "id": "5bd559d3620895a8",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI",
+    "date": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "id": "cafa28babd98a68f",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI",
+    "date": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "id": "d83a856607b58afd",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI",
+    "date": "2026-12-18T00:00:00+00:00"
   },
   {
     "id": "c55ac896ce09b958",
@@ -28,13 +70,6 @@
     "date": "2026-12-17T14:00:00+00:00"
   },
   {
-    "id": "a9e79e8ade0e8634",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "url": "https://openai.com/business/customer-stories/perfectted",
-    "source": "OpenAI",
-    "date": "2026-12-17T00:00:00+00:00"
-  },
-  {
     "id": "ebba7d7b1d91adf3",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -42,45 +77,10 @@
     "date": "2026-12-16T16:00:00+00:00"
   },
   {
-    "id": "b9e09e746230010f",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "source": "OpenAI",
-    "date": "2026-12-16T00:00:00+00:00"
-  },
-  {
-    "id": "620dd4cd8a62a45f",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "source": "OpenAI",
-    "date": "2026-12-16T00:00:00+00:00"
-  },
-  {
-    "id": "4e15380ee7ce05b5",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "source": "OpenAI",
-    "date": "2026-12-15T18:00:00+00:00"
-  },
-  {
-    "id": "e86aae62215a24bc",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "source": "OpenAI",
-    "date": "2026-12-15T18:00:00+00:00"
-  },
-  {
     "id": "472a13cd5b8ace52",
     "title": "A more helpful creative agent in Google Flow",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "source": "Google AI",
     "date": "2026-12-15T18:00:00+00:00"
-  },
-  {
-    "id": "d479c9a88cf52121",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "source": "Google AI",
-    "date": "2026-12-15T17:30:00+00:00"
   }
 ]
