@@ -1,5 +1,47 @@
 [
   {
+    "id": "71e961dcc15b7cd5",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "source": "Google AI",
+    "date": "2026-12-21T16:00:00+00:00"
+  },
+  {
+    "id": "9935b53850acd722",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "date": "2026-12-21T14:00:00+00:00"
+  },
+  {
+    "id": "446ffdd3202a17c5",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI",
+    "date": "2026-12-21T06:00:00+00:00"
+  },
+  {
+    "id": "7686e777aa8296aa",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI",
+    "date": "2026-12-21T05:44:00+00:00"
+  },
+  {
+    "id": "8d12fe1fc95325c9",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI",
+    "date": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "id": "7bcfd617ed679f32",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI",
+    "date": "2026-12-21T00:00:00+00:00"
+  },
+  {
     "id": "5deaeedc4f145dbf",
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -12,41 +54,6 @@
     "url": "https://openai.com/index/human-oversight-of-ai-research",
     "source": "OpenAI",
     "date": "2026-12-18T11:30:00+00:00"
-  },
-  {
-    "id": "88243b2551bd3a7b",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "source": "OpenAI",
-    "date": "2026-12-18T08:00:00+00:00"
-  },
-  {
-    "id": "59a3bc9939b05d6b",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "source": "OpenAI",
-    "date": "2026-12-18T08:00:00+00:00"
-  },
-  {
-    "id": "5bd559d3620895a8",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "source": "OpenAI",
-    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-    "id": "cafa28babd98a68f",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "source": "OpenAI",
-    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-    "id": "d83a856607b58afd",
-    "title": "Market beyond your means",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "source": "OpenAI",
-    "date": "2026-12-18T00:00:00+00:00"
   },
   {
     "id": "c55ac896ce09b958",
@@ -75,12 +82,5 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "source": "Google AI",
     "date": "2026-12-16T16:00:00+00:00"
-  },
-  {
-    "id": "472a13cd5b8ace52",
-    "title": "A more helpful creative agent in Google Flow",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "source": "Google AI",
-    "date": "2026-12-15T18:00:00+00:00"
   }
 ]
