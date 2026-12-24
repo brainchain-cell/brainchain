@@ -1,5 +1,19 @@
 [
   {
+    "id": "7c825765ca7384c2",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "date": "2026-12-23T00:00:00+00:00"
+  },
+  {
+    "id": "4fab33da78714cc2",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "date": "2026-12-23T00:00:00+00:00"
+  },
+  {
     "id": "485b3725f878d0a2",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -33,20 +47,6 @@
     "url": "https://openai.com/index/voyager",
     "source": "OpenAI",
     "date": "2026-12-21T14:00:00+00:00"
-  },
-  {
-    "id": "446ffdd3202a17c5",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "url": "https://openai.com/index/gpt-ada-physics",
-    "source": "OpenAI",
-    "date": "2026-12-21T06:00:00+00:00"
-  },
-  {
-    "id": "7686e777aa8296aa",
-    "title": "The next generation of game development",
-    "url": "https://openai.com/index/next-generation-game-development",
-    "source": "OpenAI",
-    "date": "2026-12-21T05:44:00+00:00"
   },
   {
     "id": "5deaeedc4f145dbf",
