@@ -12,6 +12,12 @@ export const metadata: Metadata = {
       "AI workflows for work you have to get right. Practical lessons for briefs, meetings, automation and building with agents.",
     path: "/",
   }),
+  alternates: {
+    canonical: "/",
+    types: {
+      "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} RSS` }],
+    },
+  },
   metadataBase: new URL(SITE_URL),
   title: { default: SITE_TITLE, template: `%s | ${SITE_NAME}` },
   robots:

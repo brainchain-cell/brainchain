@@ -39,22 +39,22 @@ function articleJsonLd(post: Post) {
     description: post.excerpt,
     ...(post.date ? { datePublished: post.date } : {}),
     ...(post.lastReviewed ? { dateModified: post.lastReviewed } : {}),
-    mainEntityOfPage: `${SITE_URL}/posts/${post.slug}`,
-    url: `${SITE_URL}/posts/${post.slug}`,
+    mainEntityOfPage: `${SITE_URL}/posts/${post.slug}/`,
+    url: `${SITE_URL}/posts/${post.slug}/`,
     inLanguage: "en",
     author: { "@type": "Organization", name: SITE_NAME },
-    publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
   };
 }
 
 function breadcrumbJsonLd(post: Post) {
   const path = getLearningPath(post.path);
   const items = [
-    { name: "Workflows", item: `${SITE_URL}/learn` },
+    { name: "Workflows", item: `${SITE_URL}/learn/` },
     ...(path
-      ? [{ name: path.title, item: `${SITE_URL}/learn/${path.id}` }]
+      ? [{ name: path.title, item: `${SITE_URL}/learn/${path.id}/` }]
       : []),
-    { name: post.title, item: `${SITE_URL}/posts/${post.slug}` },
+    { name: post.title, item: `${SITE_URL}/posts/${post.slug}/` },
   ];
   return {
     "@context": "https://schema.org",
