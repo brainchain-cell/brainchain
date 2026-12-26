@@ -27,17 +27,19 @@ export function pageMetadata({
   path: string;
   type?: "website" | "article";
 }): Metadata {
+  const normalizedPath =
+    path === "/" ? "/" : path.endsWith("/") ? path : `${path}/`;
   const socialTitle = title === SITE_TITLE ? title : `${title} | ${SITE_NAME}`;
   return {
     title,
     description,
-    alternates: { canonical: path },
+    alternates: { canonical: normalizedPath },
     openGraph: {
       type,
       siteName: SITE_NAME,
       title: socialTitle,
       description,
-      url: path,
+      url: normalizedPath,
       images: [shareImage],
     },
     twitter: {

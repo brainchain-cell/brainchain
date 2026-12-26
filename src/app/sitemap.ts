@@ -36,19 +36,24 @@ function staticRoutes(dir = APP_DIR, segments: string[] = []): string[] {
   return routes;
 }
 
+function withTrailingSlash(route: string): string {
+  if (route === "/") return `${SITE_URL}/`;
+  return `${SITE_URL}${route.endsWith("/") ? route : `${route}/`}`;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = staticRoutes().map((route) => ({
-    url: route === "/" ? SITE_URL : `${SITE_URL}${route}`,
+    url: withTrailingSlash(route),
   }));
   const posts = getAllPosts().map((post) => ({
-    url: `${SITE_URL}/posts/${post.slug}`,
+    url: withTrailingSlash(`/posts/${post.slug}`),
     ...(post.date ? { lastModified: post.lastReviewed ?? post.date } : {}),
   }));
   const tools = getTools().map((tool) => ({
-    url: `${SITE_URL}/tools/${tool.slug}`,
+    url: withTrailingSlash(`/tools/${tool.slug}`),
   }));
   const paths = getLearningPaths().map((path) => ({
-    url: `${SITE_URL}/learn/${path.id}`,
+    url: withTrailingSlash(`/learn/${path.id}`),
   }));
   const seen = new Set<string>();
   return [...pages, ...posts, ...tools, ...paths]
